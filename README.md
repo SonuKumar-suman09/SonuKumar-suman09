@@ -1,19 +1,5 @@
----
 
-# 🎓 Education
-
-🎓 **B.Tech – Computer Science & Engineering**
-Lovely Professional University (LPU)
-
-Focus Areas:
-
-• Data Science
-• Artificial Intelligence
-• Data Structures & Algorithms
-
----
-
-# 🚀 About Me
+#About Me
 
 I am a passionate **Computer Science student specializing in Data Science and Machine Learning.**
 
@@ -114,14 +100,6 @@ Technologies:
 Python
 Scikit-Learn
 Data Processing
-
----
-
-# 📈 GitHub Stats
-
----
-
-# 🔥 GitHub Contribution Streak
 
 ---
 
