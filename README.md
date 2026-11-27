@@ -18,9 +18,9 @@
 
 ## 👋 About Me
 
-I'm **Sonu Kumar Suman**, a final-year **B.Tech Computer Science and Engineering student specializing in Data Science** at Lovely Professional University.
+I'm **Sonu Kumar Suman**, a final-year **B.Tech Computer Science and Engineering student specializing in Data Science** at Lovely Professional University, India.
 
-I enjoy turning ideas and real-world problems into practical technology solutions. My interests bring together **Data Science, Machine Learning, Generative AI, Agentic AI, data engineering and software development**.
+I build practical projects at the intersection of **Data Science, Machine Learning, Generative AI, Agentic AI and software development**. I enjoy taking a problem from data exploration and system design through implementation, evaluation and deployment.
 
 I'm especially interested in how different technologies can work together—combining intelligent workflows, reliable data systems and intuitive interfaces to build useful applications.
 
@@ -28,7 +28,8 @@ I'm especially interested in how different technologies can work together—comb
 - 📊 Working with **data analysis, machine learning and visualization**
 - 🗺️ Interested in **geospatial data systems and data harmonization**
 - ⚙️ Building with **databases, ETL and backend technologies**
-- 💡 Enjoy identifying research gaps and developing innovation concepts
+- 💡 Interested in research gaps, technology integration and innovation
+- 🎯 Career focus: Data Science, AI/ML engineering and software development
 
 ## 🧭 Areas of Interest
 
@@ -135,7 +136,7 @@ I enjoy identifying gaps between existing technologies and exploring how new com
 
 - Exploring research-led ideas across AI, data systems and automation.
 - Interested in translating technical concepts into real-world applications.
-- **Innovation portfolio: 6 patent-related innovations**, as described in my profile materials.
+- **Innovation portfolio:** 6 patent-related innovation concepts, focused on identifying research gaps and combining technologies to solve practical problems.
 
 ## 🎓 Certifications
 
@@ -159,6 +160,10 @@ I enjoy identifying gaps between existing technologies and exploring how new com
 <div align="center">
   <img src="https://raw.githubusercontent.com/SonuKumar-suman09/SonuKumar-suman09/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation"/>
 </div>
+
+## 🎯 What I'm Looking For
+
+I'm interested in entry-level opportunities, internships and collaborative projects related to **Data Science, AI/ML, Generative AI and software engineering**. I value practical problem-solving, continuous learning and building reliable products.
 
 ## 🤝 Let's Connect
 
